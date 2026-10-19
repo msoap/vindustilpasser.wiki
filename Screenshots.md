@@ -8,3 +8,7 @@
 <img width="692" height="640" alt="image" src="https://github.com/user-attachments/assets/d1a30bb0-a38e-4aff-b66c-a8e7280ac0bf" />
 
 <img width="692" height="600" alt="image" src="https://github.com/user-attachments/assets/a8028dd9-b68e-4ffc-8b4f-f47efc63e96a" />
+
+Menu bar menu:
+
+<img width="453" height="320" alt="image" src="https://github.com/user-attachments/assets/1140b702-23bd-4933-8eb6-0277836ba3fc" />
